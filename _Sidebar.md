@@ -16,3 +16,4 @@
 * Triti-Map Best Practices
 * Frequently Asked Questions
 * More Information
+* [中文版使用说明](https://github.com/fei0810/Triti-Map/wiki/manual_zh)
