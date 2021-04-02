@@ -11,8 +11,8 @@
   * region.csv
 * [Running Triti-Map](https://github.com/fei0810/Triti-Map/wiki/running_tritimap)
 * [Debug Triti-Map](https://github.com/fei0810/Triti-Map/wiki/debug_tritimap)
-* [Exploring results](https://github.com/fei0810/Triti-Map/wiki/results_tritimap)
-* [On-line Analyses](https://github.com/fei0810/Triti-Map/wiki/online_tritimap)
+* [Exploring Results](https://github.com/fei0810/Triti-Map/wiki/results_tritimap)
+* [On-line Platform](https://github.com/fei0810/Triti-Map/wiki/online_tritimap)
 * [Triti-Map Best Practices](https://github.com/fei0810/Triti-Map/wiki/bestpractices_tritimap)
 * [Frequently Asked Questions](https://github.com/fei0810/Triti-Map/wiki/faq_tritimap)
 * [More Information](https://github.com/fei0810/Triti-Map/wiki/projectinfo_tritimap)
