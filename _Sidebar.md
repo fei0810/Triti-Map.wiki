@@ -1,5 +1,5 @@
 <p align="left">
-    <img width="80" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210401150558.png">
+    <img width="80%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210401150558.png">
 </p>
 
 * Triti-Map Wiki Home
