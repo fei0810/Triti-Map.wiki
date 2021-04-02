@@ -2,18 +2,18 @@
     <img width="80%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210401150558.png">
 </p>
 
-* Triti-Map Wiki Home
-* Installing Triti-Map
-* Preparing Genome file
-* Preparing Configuration file
+* [Triti-Map Wiki Home](https://github.com/fei0810/Triti-Map/wiki)
+* [Installing Triti-Map](https://github.com/fei0810/Triti-Map/wiki/installing_tritimap)
+* [Preparing Genome file](https://github.com/fei0810/Triti-Map/wiki/preparing_genome)
+* [Preparing Configuration file](https://github.com/fei0810/Triti-Map/wiki/preparing_config)
   * config.csv
   * sample.csv
   * region.csv
-* Running Triti-Map
-* Debug Triti-Map
-* Exploring results
-* On-line Analyses
-* Triti-Map Best Practices
-* Frequently Asked Questions
-* More Information
+* [Running Triti-Map](https://github.com/fei0810/Triti-Map/wiki/running_tritimap)
+* [Debug Triti-Map](https://github.com/fei0810/Triti-Map/wiki/debug_tritimap)
+* [Exploring results](https://github.com/fei0810/Triti-Map/wiki/results_tritimap)
+* [On-line Analyses](https://github.com/fei0810/Triti-Map/wiki/online_tritimap)
+* [Triti-Map Best Practices](https://github.com/fei0810/Triti-Map/wiki/bestpractices_tritimap)
+* [Frequently Asked Questions](https://github.com/fei0810/Triti-Map/wiki/faq_tritimap)
+* [More Information](https://github.com/fei0810/Triti-Map/wiki/projectinfo_tritimap)
 * [中文版使用说明](https://github.com/fei0810/Triti-Map/wiki/manual_zh)
