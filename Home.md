@@ -1,5 +1,3 @@
-Welcome to the Triti-Map wiki!
-
 <p align="center">
     <img width="50%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210401150558.png">
 </p>
