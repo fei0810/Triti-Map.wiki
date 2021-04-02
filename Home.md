@@ -1,3 +1,21 @@
 Welcome to the Triti-Map wiki!
 
-English | [中文](https://github.com/fei0810/Triti-Map/wiki/manual_zh)
+<p align="center">
+    <img width="50%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210401150558.png">
+</p>
+
+**[Triti-Map](https://github.com/fei0810/Triti-Map)** is a Snakemake-based pipeline for gene mapping in Triticeae, which contains a suite of user-friendly computational packages and web-interface integrating multi-omics data from Triticeae species including genomic, epigenomic, evolutionary and homologous information.
+
+**Triti-Map** could efficiently explore trait-related genes or functional elements not present in the reference genome and reduce the time and labor required for gene mapping in large genome species.
+
+<h3 align="center">Triti-Map workflow overview</h3>
+
+<p align="center">
+    <img width="80%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210330151508.png">
+</p>
+
+Triti-Map ptimization steps to address specific challenges of Triticeae gene-mapping
+
+<p align="center">
+    <img width="80%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210330151509.png">
+</p>
