@@ -16,7 +16,7 @@
 
 其中，Interval Mapping Module 和 Assembly Module 为命令行软件，输入为混池测序 DNA-Seq（ChIP-Seq/WGS）或 RNA-Seq 数据，可以一步生成包括性状关联区间、突变位点和新基因在内的多种结果。
 
-Web-based Annotation Module 为[在线分析平台](http://bioinfo.sibs.ac.cn/tritimap/)。Triti-Map 收集了小麦族各物种和六倍体小麦已有测序品种的基因组信息。统一进行了基因功能注释和转录因子结合位点预测，同时整合了各物种有代表性的表观修饰数据。该平台可以进行包括 SNP 注释与可视化展示、同源基因分析、小麦族共线性区间分析和新序列功能注释在内的多种分析，可以为小麦族基因克隆提供更加丰富的参考信息。
+Web-based Annotation Module 为[在线分析平台](http://bioinfo.cemps.ac.cn/tritimap/)。Triti-Map 收集了小麦族各物种和六倍体小麦已有测序品种的基因组信息。统一进行了基因功能注释和转录因子结合位点预测，同时整合了各物种有代表性的表观修饰数据。该平台可以进行包括 SNP 注释与可视化展示、同源基因分析、小麦族共线性区间分析和新序列功能注释在内的多种分析，可以为小麦族基因克隆提供更加丰富的参考信息。
 
 ### Triti-Map 分析流程图
 
@@ -34,7 +34,7 @@ Web-based Annotation Module 为[在线分析平台](http://bioinfo.sibs.ac.cn/tr
 
 开发者：zhaofei920810@gmail.com
 
-实验室主页： http://bioinfo.sibs.ac.cn/zhanglab/
+实验室主页： http://bioinfo.cemps.ac.cn/zhanglab/
 
 ## 安装 Triti-Map
 
@@ -549,7 +549,7 @@ seqid	hit_db	hit_id	hit_desc	hit_url	hsp_bit_score	hsp_align_len	hsp_identity	hs
 
 ## 在线注释模块
 
-Triti-Map 的上游分析结果可以配套[在线分析平台](http://bioinfo.sibs.ac.cn/tritimap/)进行后续分析和可视化展示。包括对 SNP 进行功能和表观修饰注释，对基因进行同源基因分析，对性状关联区间进行共线性分析，对特异性片段进行功能注释等。
+Triti-Map 的上游分析结果可以配套[在线分析平台](http://bioinfo.cemps.ac.cn/tritimap/)进行后续分析和可视化展示。包括对 SNP 进行功能和表观修饰注释，对基因进行同源基因分析，对性状关联区间进行共线性分析，对特异性片段进行功能注释等。
 
 **在线分析平台主要功能示意图**
 
@@ -587,7 +587,7 @@ A：部分材料可能已知大致的定位区间但是无法在基因组中找�
 
 A：针对多倍体小麦之间各亚基因组复杂的同源和变异特性，在仅进行序列组装模块分析时，Triti-Map 特别的引入了外部序列数据库参数来进行组装序列过滤。
 
-通过 Triti-Map 的定位模块或其它方法已经得到高可信度性状关联区间后，可以首先通过[Triti-Map 在线分析平台](http://bioinfo.sibs.ac.cn/tritimap/)下载该关联区间在所有小麦族物种不同亚基因组的共线性区域序列。在配置文件 `config.yaml` 中将 `denovo_filter_method` 参数设置为 `external_fasta`，将 `filter_region_file` 设置为已经下载好的 fasta 文件路径，如 `region.fasta`。
+通过 Triti-Map 的定位模块或其它方法已经得到高可信度性状关联区间后，可以首先通过[Triti-Map 在线分析平台](http://bioinfo.cemps.ac.cn/tritimap/)下载该关联区间在所有小麦族物种不同亚基因组的共线性区域序列。在配置文件 `config.yaml` 中将 `denovo_filter_method` 参数设置为 `external_fasta`，将 `filter_region_file` 设置为已经下载好的 fasta 文件路径，如 `region.fasta`。
 
 在该模式下，组装出的混池特异性序列将会和性状关联区间的所有共线性序列进行比对，从而在更大范围内筛选可能和性状相关的新基因。
 
