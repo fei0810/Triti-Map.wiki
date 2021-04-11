@@ -13,7 +13,7 @@
 * [Exploring Results](https://github.com/fei0810/Triti-Map/wiki/results_tritimap)
   * [Interval Mapping Module Results](https://github.com/fei0810/Triti-Map/wiki/results_mapping)
   * [Assembly Module Results](https://github.com/fei0810/Triti-Map/wiki/results_assembly)
-* [On-line Platform](https://github.com/fei0810/Triti-Map/wiki/online_tritimap)
+* [Online Annotation Platform](https://github.com/fei0810/Triti-Map/wiki/online_tritimap)
 * Triti-Map Best Practices
 * [Frequently Asked Questions](https://github.com/fei0810/Triti-Map/wiki/faq_tritimap)
 * [More Information](https://github.com/fei0810/Triti-Map/wiki/projectinfo_tritimap)
