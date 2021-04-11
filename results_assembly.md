@@ -46,6 +46,7 @@ CCACATCGCCGCCACGAGTCGTCTTCCCCGAGCACGGCCG
 ```
 
 **examle ID**:`17655292:chr1A:2501389:378S202M:580:Res`
+
 **explanation** `original assembly sequence ID:located chromosome:chromosome position:CIGAR information:sequence length:pool name`
 
 **\*\_candiadate_denovo_pfam_anno.txt**
