@@ -1,12 +1,12 @@
 ## FAQ
 
-**Q: Which species can Triti-Map be used to analyze?**
+### Q: Which species can Triti-Map be used to analyze?
 
 A: The Triti-Map analysis pipeline is designed for Triticeae species represented by hexaploid wheat, with several steps optimized for large genomic crops and related adjustments to the way results are visualized. However, in principle, Triti-Map can perform BSA analysis and sequence assembly analysis of trait-related genes on pool sequencing data of any species.
 
 It should be noted that Triti-Map is not suitable for processing genomic data with a large number of scaffolds. If the genome file has a large number of scaffolds in addition to the regular chromosomes, it is recommended to use `samtools faidx` command or `seqkit grep` command of seqkit to first extract the chromosome-level genome as the reference genome file before analysis.
 
-**Q: What kind of data can Triti-Map analyze?**
+### Q: What kind of data can Triti-Map analyze?
 
 A: In terms of high-throughput sequencing data types, Triti-Map is designed and developed for ChIP-seq data, but in principle, the Interval Mapping Module can analyze most high-throughput sequencing data including whole genome resequencing (WGS), exome sequencing and transcriptome sequencing.
 
@@ -14,11 +14,11 @@ It is important to note that exome sequencing data is not applicable to Assembly
 
 As far as the type of sequenced material is concerned, the Interval Mapping Module of Triti-Map currently only supports using the QTLseq Delta snpindex method and does not set corresponding filters for EMS mutagenesis data, so it is currently more suitable for analyzing materials with specific traits obtained through hybrid recombination. The Assembly Module is particularly suitable for cases such as crosses of wheat with different ploidy to obtain superior genes, which often have large segments of variation compared to the reference genome or do not exist in the reference genome.
 
-**Q: Which histone modifications should be used by Triti-Map when using ChIP-seq data?**
+### Q: Which histone modifications should be used by Triti-Map when using ChIP-seq data?
 
 A: It has been tested that the combination of H3K27me3 and H3K4me3 is more suitable for performing the Interval Mapping Module analysis, and H3K36me3 is suitable for the Assembly Module analysis. If both modules are performed, it is recommended to use the above three modifications simultaneously.
 
-**Q: When using only the Assembly Module of Triti-Map, how can I filter the assembled sequences using the specified intervals?**
+### Q: When using only the Assembly Module of Triti-Map, how can I filter the assembled sequences using the specified intervals?
 
 A: Some plant materials may have known approximate locus intervals but the trait-related genes cannot be found in the genome, so you can use the Assembly Module of Triti-Map only for new gene identification.
 
@@ -26,7 +26,7 @@ If the known trait locus interval length is too small (less than 1Mb), it is rec
 
 In the configuration file `config.yaml`, set the `denovo_filter_method` parameter to `external_region` and `filter_region_file` to the file path of `region.csv`.
 
-**Q: When using only the Assembly Module of Triti-Map, how can I filter the assembly sequences using the specified database?**
+### Q: When using only the Assembly Module of Triti-Map, how can I filter the assembly sequences using the specified database?
 
 A: In view of the complex homology and variability of subgenomes among Triticeae, Triti-Map specially introduces external sequence database parameters for assembled sequence filtering when only the Assembly Module is used for analysis.
 
@@ -36,7 +36,7 @@ In the configuration file `config.yaml`, set the parameter `denovo_filter_method
 
 In this mode, the assembled pool-specific sequences will be compared with all collinearity regions, thus screening for new genes that may be associated with the trait in a larger scale.
 
-**Q: How should the parameter `filter_probs` be set when Triti-Map filters the original trait-related intervals?**
+### Q: How should the parameter `filter_probs` be set when Triti-Map filters the original trait-related intervals?
 
 A: There is no fixed setting standard for `filter_probs`, but it is related to the accuracy of sample sampling in the pool, the sequencing depth of the pool and the purity of the sample material.
 
@@ -44,7 +44,7 @@ For two mixed pools with pure material and sufficient sequencing depth, the `fil
 
 If there is no high confidence interval due to unreasonable setting of `filter_probs`, Triti-Map will report an error automatically. Then you can reset the appropriate `filter_probs` according to the original result in `xxx_yyy_qtlseqr_raw_region.txt`, and just re-run the main program.
 
-**Q: What performance servers are required to run Triti-Map?**
+### Q: What performance servers are required to run Triti-Map?
 
 Past analysis experience shows that the most memory-consuming part of the Triti-Map analysis process is the assembly step in the Assembly Module.
 
