@@ -357,7 +357,7 @@ Options:
   -h, --help              Show this message and exit.
 ```
 
-因为完整的分析时间较长，建议使用 `screnn` 或类似程序置于服务器后台运行 Triti-Map。
+因为完整的分析时间可能较长，建议使用 `screen`（https://www.gnu.org/software/screen/）程序在服务器后台运行 Triti-Map。
 
 ### 查看和处理错误
 
