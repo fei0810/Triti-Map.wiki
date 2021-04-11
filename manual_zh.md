@@ -545,7 +545,7 @@ seqid	hit_db	hit_id	hit_desc	hit_url	hsp_bit_score	hsp_align_len	hsp_identity	hs
     <img width="50%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210401170136.png">
 </p>
 
-该图为全基因组 Delta SNPindex 的性状关联区间局部放大图。其中纵坐标表示`Delta SNPindex`，横坐标染色体位置，蓝色线表示 QTLseqR 计算得出的 99% 置信区间对应 Delta SNPindex 数值。红色部分表示该位置为计算出的性状关联区间。
+该图为全基因组 Delta SNPindex 的性状关联区间局部放大图。其中纵坐标表示`Delta SNPindex`，横坐标染色体位置，蓝色线表示 QTLseqR 计算得出的 99% 置信区间对应 Delta SNPindex 数值。阴影部分表示该位置为计算出的性状关联区间。
 
 ## 在线注释模块
 
