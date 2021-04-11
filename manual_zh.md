@@ -501,7 +501,7 @@ CCACATCGCCGCCACGAGTCGTCTTCCCCGAGCACGGCCG
 
 de novo 组装序列示例 ID：`17655292:chr1A:2501389:378S202M:580:res`
 
-序列 ID 命名规则说哦：`原始组装序列ID:比对基因组序列所在染色体:比对基因组序列对应染色体位置:比对相关的CIGAR信息:序列长度:对应混池`
+序列 ID 命名规则说明：`原始组装序列ID:比对基因组序列所在染色体:比对基因组序列对应染色体位置:比对相关的CIGAR信息:序列长度:对应混池`
 
 `*_candiadate_denovo_pfam_anno.txt`：
 
