@@ -10,7 +10,6 @@
   * [sample.csv](https://github.com/fei0810/Triti-Map/wiki/preparing_configsample)
   * [region.csv](https://github.com/fei0810/Triti-Map/wiki/preparing_configregion)
 * [Running Triti-Map](https://github.com/fei0810/Triti-Map/wiki/running_tritimap)
-* [Debug Triti-Map](https://github.com/fei0810/Triti-Map/wiki/debug_tritimap)
 * [Exploring Results](https://github.com/fei0810/Triti-Map/wiki/results_tritimap)
 * [On-line Platform](https://github.com/fei0810/Triti-Map/wiki/online_tritimap)
 * [Triti-Map Best Practices](https://github.com/fei0810/Triti-Map/wiki/bestpractices_tritimap)
