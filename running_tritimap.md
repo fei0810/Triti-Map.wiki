@@ -96,3 +96,9 @@ Options:
 ```
 
 Because a complete analysis can take a long time, we recommend that you can run Triti-Map to the background using `screen`（https://www.gnu.org/software/screen/) program.
+
+### Viewing and handling error messages
+
+If an error occurs during the analysis process, you can locate the error step through the error message, or you can find the cause of the error through the corresponding log file.
+
+If an error occurs in the middle of the analysis process, you can directly run `tritimap run` again after modifying the correct parameters, and the steps that have already generated results will be automatically skipped and run directly from the unfinished steps.
