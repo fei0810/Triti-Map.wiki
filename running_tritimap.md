@@ -11,13 +11,19 @@ tritimap run -j 30 all
 `tritimap run` supports a total of three analysis modes, corresponding to the following parameters and commands.
 
 - **`only_mapping`**
+  
   Running only the **Interval Mapping Module** for BSA analysis, which is used to identify trait association intervals and mutations.
+  
   `tritimap run -j 30 only_mapping`
 - **`only_assembly`**
+  
   Running **Assembly Module** for sequence assembly only, used to identify new genes for trait associations.
+  
   `tritimap run -j 30 only_assembly`
 - **`all`**
+  
   Running both the **Interval Mapping Module** and the **Assembly Module**.
+  
   `tritimap run -j 30 all`
 
 ### Testing run and creating a DAG (directed acyclic graph) of jobs
