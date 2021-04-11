@@ -25,3 +25,43 @@ The Assembly Module results are located in the directory `07_assembleout`, the `
 - `*_unmap_*`: indicates the sequence information that does not match with the reference genome at all, corresponding to `*_candidater_*`
 
 Generally speaking, the results that are most worthy of further analysis are `*_candiadate_denovo_pfam_anno.txt`, `*_candiadate_denovo_blast_anno.txt` and `xxx_candiadate_denovo_pfam_anno.fasta`.
+
+
+***
+
+**\*\_candiadate_denovo.fasta**
+
+```
+>17655292:chr1A:2501389:378S202M:580:Res
+TTTAGTTCTAGCCACATAATTATTTCCAGGATTTTATTAAATGATTTAGTATTTTTACTA
+AACCAAAACAAAACAGAACAATAAAAAAAAACTGAAATAGAAAGCAAATAGAAATAAGAG
+AGAGAGAGAGAGAGAGAGAGTAGGCCACTAGGCCACTTACCTGGACCTACCTGGCCCAGC
+GCCAGGCCACCAACGGCCCAGCCCACCAGCACCTCGCCCGTCGTCTTCCTCCCCTCGCCC
+CGAAGCAGCTGCGTGCCAGCAGCAGCGCACACCGGAGGTCTCCACCTCCTGCTTCGCGGT
+GGCAGCCTCCCTGGCCTCCTAACCGCGCCACGGAGACACCCGCGGCCCCCTCGACCCTCT
+CTGGCTCTCCCTGGACCTCTCTCCCTCCTCTGCTCTCTCCCTACGACGCCACCGAACACG
+CCCATCGCCGCCGTTGGCCGTAGCCGCGACCACCGTACCTTCCTAGCCCATCCAACATGC
+TCGAGAATTCCGCCTCGACCCCCTCTTTCTTCCACCCCAAGCCACGCCACCGCGGGAGCC
+CCACATCGCCGCCACGAGTCGTCTTCCCCGAGCACGGCCG
+```
+
+**examle ID**:`17655292:chr1A:2501389:378S202M:580:Res`
+**explanation** `original assembly sequence ID:located chromosome:chromosome position:CIGAR information:sequence length:pool name`
+
+**\*\_candiadate_denovo_pfam_anno.txt**
+
+```
+seqid   Description    E-value       Model
+23558405:chr7B:733811080:14S493M9I1522M:2038:res        NB-ARC NB-ARC domain    2.3e-37       PF00931.22
+```
+
+Left to right: sequence ID, function description, E-value, pfam domain ID
+
+**\*\_candiadate_denovo_blast_anno.txt**
+
+```
+seqid	hit_db	hit_id	hit_desc	hit_url	hsp_bit_score	hsp_align_len	hsp_identity	hsp_query_from	hsp_query_to	hsp_hit_from	hsp_hit_to
+23558405:chr7B:733811080:14S493M9I1522M:2038:res	EM_CDS	AUO29721.1	Triticum urartu powdery mildew resistance protein	https://www.ebi.ac.uk/ena/data/view/AUO29721.1	3514.25	1958	99.8	81	2038	1	1958
+```
+
+Left to right: sequence ID, blast database, hit sequence id, hit sequence description, hit sequence ENA url, blast bit score, align length, blast identity, query start position, query end position, hit start position, hit end position
