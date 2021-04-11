@@ -6,9 +6,9 @@
 * [Installing Triti-Map](https://github.com/fei0810/Triti-Map/wiki/installing_tritimap)
 * [Preparing Genome file](https://github.com/fei0810/Triti-Map/wiki/preparing_genome)
 * [Preparing Configuration file](https://github.com/fei0810/Triti-Map/wiki/preparing_config)
-  * config.csv
-  * sample.csv
-  * region.csv
+  * [config.csv](https://github.com/fei0810/Triti-Map/wiki/preparing_configcsv)
+  * [sample.csv](https://github.com/fei0810/Triti-Map/wiki/preparing_configsample)
+  * [region.csv](https://github.com/fei0810/Triti-Map/wiki/preparing_configregion)
 * [Running Triti-Map](https://github.com/fei0810/Triti-Map/wiki/running_tritimap)
 * [Debug Triti-Map](https://github.com/fei0810/Triti-Map/wiki/debug_tritimap)
 * [Exploring Results](https://github.com/fei0810/Triti-Map/wiki/results_tritimap)
