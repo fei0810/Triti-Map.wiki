@@ -4,7 +4,7 @@
 
 A: The Triti-Map analysis pipeline is designed for Triticeae species represented by hexaploid wheat, with several steps optimized for large genomic crops and related adjustments to the way results are visualized. However, in principle, Triti-Map can perform BSA analysis and sequence assembly analysis of trait-related genes on pool sequencing data of any species.
 
-It should be noted that Triti-Map is not suitable for processing genomic data with a large number of scaffolds. If the genome file has a large number of scaffolds in addition to the regular chromosomes, it is recommended to use `samtools faidx` command or `seqkit grep` command of seqkit to first extract the chromosome-level genome as the reference genome file before analysis.
+You should note that Triti-Map is not suitable for processing genomic data with a large number of scaffolds. If the genome file has a large number of scaffolds in addition to the regular chromosomes, it is recommended to use `samtools faidx` command or `seqkit grep` command of seqkit to first extract the chromosome-level genome as the reference genome file before analysis.
 
 ### Q: What kind of data can Triti-Map analyze?
 
