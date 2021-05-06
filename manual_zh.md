@@ -3,7 +3,7 @@
 ## Triti-Map 介绍
 
 <p align="center">
-    <img width="50%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210401150558.png">
+    <img src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210401150558.png">
 </p>
 
 [Triti-Map](https://github.com/fei0810/Triti-Map) 是一套结合多组学 BSA 定位分析和*de novo*序列组装的小麦族功能基因定位分析流程。通过 [Snakemake](https://snakemake.github.io/) 开发，共包含三个分析模块：
@@ -20,15 +20,11 @@ Web-based Annotation Module 为[在线分析平台](http://bioinfo.cemps.ac.cn/t
 
 ### Triti-Map 分析流程图
 
-<p align="center">
-    <img width="80%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210330151508.png">
-</p>
+![](https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210330151508.png)
 
 ### Triti-Map 具体分析方法和针对性优化内容
 
-<p align="center">
-    <img width="80%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210330151509.png">
-</p>
+![](https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210330151509.png)
 
 ## 作者信息
 
@@ -95,6 +91,17 @@ python setup.py install
 ```
 
 说明：使用源码进行安装时，需要自行安装 Triti-Map 其它依赖软件，可以通过目录中的`tritimap_env.yaml`配合`conda`进行安装。
+
+### 使用 Docker 安装使用 Triti-Map
+
+你也可以通过 Docker 安装使用 Triti-Map, 查看 [如何安装 Docker](https://docs.docker.com/engine/install/)，然后通过下面的命令安装 Triti-Map:
+
+```sh
+# 下载 Triti-Map
+docker pull fei0810/tritimap:v0.9.5
+# 运行 Docker 镜像
+docker run -i -t fei0810/tritimap:v0.9.5 /bin/bash
+```
 
 ## 准备相关文件
 
@@ -171,7 +178,7 @@ tritimap init
 - sample.csv：原始分析数据样本信息文件
 - region.csv：序列组装过滤区间文件（仅在单独使用`Assembly Module`时需要）
 
-#### 修改样本信息文件 cample.csv
+#### 修改样本信息文件 sample.csv
 
 样本信息文件为`,`分割的 CSV 文件，包括数据的样本名、测序类型、混池基因型和文件位置等信息。
 
@@ -257,12 +264,12 @@ chr7A,724000000,730000000
   - `pop_struc`：**重要**，混池样本的群体结构。如果混池数据为 F2 代则填 **F2** ；如果混池数据为 RIL 群体或所有个体均为纯合则填写 **RIL**。
   - `bulksize`：混池样本数量，如每个混池由 30 个样本混合，则填写 **30**。
   - `winsize`：无需修改，进行数据矫正时的滑窗长度，默认为 1000000(1Mb)。
-  - `filter_probs`：**重要**，根据 Delta snpindex 和 snpconut/Mb 对原始定位结果进行过滤的百分比。如果该值为 0.75，则表示候选定位区间的平均 Delta snpindex 和每 1Mb 的平均 SNP 数量要同时大于所有原始结果对应数值的 75%。
-  - `fisher_p`: 无需修改，过滤性状关联区间的 SNP 位点，使用 fisher test 计算每个位点的 pvalue，默认为为 0.0001。
+  - `filter_percentage`：**重要**，根据 Delta snpindex 和 snpconut/Mb 对原始定位结果进行过滤的百分比。如果该值为 0.75，则表示候选定位区间的平均 Delta snpindex 和每 1Mb 的平均 SNP 数量要同时大于所有原始结果对应数值的 75%。
+  - `fisher_p`: 无需修改，过滤性状关联区间的 SNP 位点，使用 fisher test 计算每个位点的 pvalue，默认为 0.0001。
   - `min_length`：候选性状关联区间的最小长度，针对小麦族等大基因组物种，默认为 1000000(1Mb)，无需修改。
 - `bulk_specific`: **重要**，如何定义混池特异性序列
-  - `identical_percentage`: 两组混池组装序列 blast 比对结果的 identical 过滤值，**默认为 0.85**，表示 identical 大于 85% 的序列将会被过滤掉。
-  - `length_percentage`：两组混池组装序列 blast 比对结果中比对长度占序列总长的比例，**默认为 0.85**，表示比对长度超过总长 85% 的序列将会被过滤掉。
+  - `identical_percentage`: 两组混池组装序列 blast 比对结果的 identical 过滤值，默认为 0.85，表示 identical 大于 85%的序列将会被过滤掉。
+  - `length_percentage`：两组混池组装序列 blast 比对结果中比对长度占序列总长的比例，默认为 0.85，表示比对长度超过总长 85% 的序列将会被过滤掉。
 - `merge_lib`：如何处理同一混池的多组不同修饰数据。**默认为`merge`**，即先进行样本合并再进行组装，可以得到更好的结果；如果处理六倍体小麦等大基因组数据且服务器内存小于 300G 时，可以修改为`split`，即对每一组数据单独组装再合并进行后续分析。
 - `memory`：转录组序列使用 SPAdes 进行组装时可用最大内存，`300` 表示 300G。
 - `denovo_filter_method`: **重要**，混池特异性序列过滤方式，在仅运行组装模块(only_assembly)时有效。设置为`external_region`表示用户在`region.csv`文件中自定义过滤区间；设置为`external_fasta`表示用户使用自己准备的外部 fasta 序列作为过滤数据库，请参考 Q&A。
@@ -528,27 +535,21 @@ seqid	hit_db	hit_id	hit_desc	hit_url	hsp_bit_score	hsp_align_len	hsp_identity	hs
 
 **全基因组 Delta SNPindex**
 
-<p align="center">
-    <img width="70%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210310150108.png">
-</p>
+![](https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210310150108.png)
 
 纵坐标表示`Delta SNPindex`，横坐标染色体位置。蓝色线表示 QTLseqR 计算得出的 99% 置信区间对应 Delta SNPindex 数值，灰颜色点表示对应的 SNP 低于此值，黑颜色的点表示对应的 SNP 高于此值。
 
 **全基因组 SNP count**
 
-<p align="center">
-    <img width="70%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210310150210.png">
-</p>
+![](https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210310150210.png)
 
 纵坐标表示 SNPcount,横坐标表示染色体位置。
 
 **性状关联区间局部 Delta SNPindex** （每个性状关联区间都会单独生成对应的可视化结果）
 
-<p align="center">
-    <img width="50%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210401170136.png">
-</p>
+![](https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210401170136.png)
 
-该图为全基因组 Delta SNPindex 的性状关联区间局部放大图。其中纵坐标表示`Delta SNPindex`，横坐标染色体位置，蓝色线表示 QTLseqR 计算得出的 99% 置信区间对应 Delta SNPindex 数值。阴影部分表示该位置为计算出的性状关联区间。
+该图为全基因组 Delta SNPindex 的性状关联区间局部放大图。其中纵坐标表示`Delta SNPindex`，横坐标染色体位置，蓝色线表示 QTLseqR 计算得出的 99% 置信区间对应 Delta SNPindex 数值。红色部分表示该位置为计算出的性状关联区间。
 
 ## 在线注释模块
 
@@ -556,9 +557,7 @@ Triti-Map 的上游分析结果可以配套[在线分析平台](http://bioinfo.c
 
 **在线分析平台主要功能示意图**
 
-<p align="center">
-    <img width="80%" src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210401170258.png">
-</p>
+![](https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210401170258.png)
 
 ## 支持
 
@@ -590,15 +589,15 @@ A：部分材料可能已知大致的定位区间但是无法在基因组中找�
 
 A：针对多倍体小麦之间各亚基因组复杂的同源和变异特性，在仅进行序列组装模块分析时，Triti-Map 特别的引入了外部序列数据库参数来进行组装序列过滤。
 
-通过 Triti-Map 的定位模块或其它方法已经得到高可信度性状关联区间后，可以首先通过[Triti-Map 在线分析平台](http://bioinfo.cemps.ac.cn/tritimap/)下载该关联区间在所有小麦族物种不同亚基因组的共线性区域序列。在配置文件 `config.yaml` 中将 `denovo_filter_method` 参数设置为 `external_fasta`，将 `filter_region_file` 设置为已经下载好的 fasta 文件路径，如 `region.fasta`。
+通过 Triti-Map 的定位模块或其它方法已经得到高可信度性状关联区间后，可以首先通过[Triti-Map 在线分析平台](https://github.com/fei0810/Triti-Map)下载该关联区间在所有小麦族物种不同亚基因组的共线性区域序列。在配置文件 `config.yaml` 中将 `denovo_filter_method` 参数设置为 `external_fasta`，将 `filter_region_file` 设置为已经下载好的 fasta 文件路径，如 `region.fasta`。
 
 在该模式下，组装出的混池特异性序列将会和性状关联区间的所有共线性序列进行比对，从而在更大范围内筛选可能和性状相关的新基因。
 
-**Q: Triti-Map 对原始性状关联区间进行过滤时，参数 `filter_probs` 应该如何设置？**
+**Q: Triti-Map 对原始性状关联区间进行过滤时，参数 `filter_percentage` 应该如何设置？**
 
-A：`filter_probs` 参数并没有一个固定的设置标准，但是和混池样本采样的准确性、混池测序深度以及样本材料是否纯合有关。对于两个混池全部为纯合材料且测序深度足够的情况下，可以将`filter_probs`设置为 0.75 或以上；对于非纯和材料或者测序深度较低的情况，可以将`filter_probs`设置为 0.5。
+A：`filter_percentage` 参数并没有一个固定的设置标准，但是和混池样本采样的准确性、混池测序深度以及样本材料是否纯合有关。对于两个混池全部为纯合材料且测序深度足够的情况下，可以将`filter_percentage`设置为 0.75 或以上；对于非纯和材料或者测序深度较低的情况，可以将`filter_percentage`设置为 0.5。
 
-如果因为`filter_probs`设置不合理而导致没有定位区间，Triti-Map 会自动报错。然后可以根据`xxx_yyy_qtlseqr_raw_region.txt`中的原始结果重新设置合适的`filter_probs`，重新运行主程序即可。
+如果因为`filter_percentage`设置不合理而导致没有定位区间，Triti-Map 会自动报错。然后可以根据`xxx_yyy_qtlseqr_raw_region.txt`中的原始结果重新设置合适的`filter_percentage`，重新运行主程序即可。
 
 **Q：运行 Triti-Map 需要什么性能的服务器？**
 
@@ -608,8 +607,8 @@ A：`filter_probs` 参数并没有一个固定的设置标准，但是和混池�
 
 错误信息和需求可以通过 [GitHub issue](https://github.com/fei0810/Triti-Map/issues) 进行提交。
 
-### 已知问题
+开发者联系方式 zhaofei920810@gmail.com
 
-- bwa-mem2 目前依旧处于测试阶段，偶尔情况下可能并不稳定，将尽快支持选在使用工具 bwa mem 或者 bwa-mem2
+### 更新日志
 
 ### 引用
