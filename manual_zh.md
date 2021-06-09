@@ -3,7 +3,7 @@
 ## Triti-Map 介绍
 
 <p align="center">
-    <img src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210609104812.png">
+    <img src="https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210401150558.png">
 </p>
 
 [Triti-Map](https://github.com/fei0810/Triti-Map) 是一套结合多组学 BSA 定位分析和*de novo*序列组装的小麦族功能基因定位分析流程。通过 [Snakemake](https://snakemake.github.io/) 开发，共包含三个分析模块：
@@ -20,11 +20,11 @@ Web-based Annotation Module 为[在线分析平台](http://bioinfo.cemps.ac.cn/t
 
 ### Triti-Map 分析流程图
 
-![](https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210330151508.png)
+![](https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210609104812.png)
 
 ### Triti-Map 具体分析方法和针对性优化内容
 
-![](https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210330151509.png)
+![](https://kaopubear-1254299507.cos.ap-shanghai.myqcloud.com/picgo/20210609104814.png)
 
 ## 作者信息
 
